@@ -15,7 +15,8 @@
     "linkedin": "LinkedIn",
     "contact": "Me contacter",
     "cv": "Voir mon CV",
-    "portfolioLabel": "Mon Portfolio"
+    "portfolioLabel": "Mon Portfolio",
+    "mode3dCta": "Mode 3D"
   },
   "about": {
     "title": "À propos",
@@ -326,6 +327,46 @@
     "home": {
       "title": "Izayid Ali — Développeur Full-Stack | Portfolio",
       "description": "Izayid Ali (Iza), développeur full-stack — Next.js, Angular, Spring Boot, NestJS, Laravel. Découvrez mes projets, mon CV et mes certifications."
+    },
+    "scene3d": {
+      "title": "Portfolio 3D — Izayid Ali",
+      "description": "Explorez le portfolio d'Izayid Ali dans une chambre 3D interactive : projets, CV, diplômes et contact."
+    }
+  },
+  "scene3d": {
+    "loading": "Chargement de la scène 3D...",
+    "backToSimple": "Mode simple",
+    "close": "Fermer",
+    "empty": "Rien à afficher pour le moment.",
+    "mobileHint": "Vue optimisée pour ordinateur — tactile pris en charge",
+    "hotspots": {
+      "laptop": "Projets",
+      "notebook": "CV",
+      "envelope": "Contact",
+      "frame": "À propos",
+      "bookshelf": "Diplômes"
+    },
+    "panels": {
+      "laptop": {
+        "title": "Mes projets"
+      },
+      "notebook": {
+        "title": "Mon CV",
+        "description": "Retrouvez mon parcours complet en un coup d'œil.",
+        "openCta": "Ouvrir le PDF",
+        "pageCta": "Voir la page CV"
+      },
+      "envelope": {
+        "title": "Me contacter",
+        "description": "Une idée de projet ou une question ? Écrivez-moi.",
+        "cta": "Aller au formulaire de contact"
+      },
+      "frame": {
+        "title": "À propos de moi"
+      },
+      "bookshelf": {
+        "title": "Diplômes & formations"
+      }
     }
   },
   "chat": {
